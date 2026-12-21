@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "vocoders": {
+    "v1": {
+      "name": "vocos.onnx",
+      "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-v1/vocos.onnx",
+      "size": 54156044,
+      "sha256": "33290ab23cde8143894e14269d987e33a3bd971bc0bd6c6ba3246306a4f27b7b"
+    }
+  },
+  "voices": [
+    {
+      "id": "ruoxi",
+      "name": "若汐",
+      "description": "溫柔的年輕女聲",
+      "version": 1,
+      "vocoder": "v1",
+      "files": [
+        {
+          "name": "matcha.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v1/matcha.onnx",
+          "size": 74313178,
+          "sha256": "db0a4a99511ae32e9f5cbf5bf35d88b61d7dec06a948281ba0227037e5d11b38"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v1/tokens.txt",
+          "size": 487,
+          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
+        }
+      ]
+    }
+  ],
+  "license": "CC-BY-NC-ND-4.0"
+}
