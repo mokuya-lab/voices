@@ -18,6 +18,12 @@
       "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-b8/vocos.onnx",
       "size": 54156091,
       "sha256": "874d7690f52e871c623096ab4d431d82c2b711a246ad18e9fb639b6444003d17"
+    },
+    "c2": {
+      "name": "vocos.onnx",
+      "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-c2/vocos.onnx",
+      "size": 54156091,
+      "sha256": "41dbe7483f303b3a3911390d585ab5caccc66e8e4169a49a1f6abeafd69e672c"
     }
   },
   "voices": [
@@ -86,6 +92,28 @@
         }
       ],
       "gender": "female"
+    },
+    {
+      "id": "c2",
+      "name": "青嵐",
+      "description": "清爽的少年聲",
+      "version": 1,
+      "vocoder": "c2",
+      "files": [
+        {
+          "name": "matcha.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/c2-v1/matcha.onnx",
+          "size": 74313178,
+          "sha256": "e238734c01682108fac9bf1df73ba646b194c2d972cf839b3b3307bb3dd14554"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/c2-v1/tokens.txt",
+          "size": 487,
+          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
+        }
+      ],
+      "gender": "male"
     }
   ],
   "license": "CC-BY-NC-ND-4.0"
