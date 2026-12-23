@@ -29,7 +29,13 @@
           "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
         }
       ],
-      "gender": "female"
+      "gender": "female",
+      "sample": {
+        "name": "sample.m4a",
+        "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v1/sample.m4a",
+        "size": 68119,
+        "sha256": "5cdfd37ebde31aae03d56913618de50ea9f526e870c3c972d8296f1a31a3276e"
+      }
     },
     {
       "id": "b9",
