@@ -10,10 +10,10 @@ Every voice is synthetic: it was designed with a text prompt and does not imitat
 | ID | Name | Description | Version | Files |
 |---|---|---|---|---|
 | `ruoxi` | 若汐 (female) | 溫柔的年輕女聲 | 1 | 74 MB + vocoder `v1` (54 MB) |
-| `b8` | 星鈴 (female) | 清亮靈動的少女聲 | 1 | 74 MB + vocoder `b8` (54 MB) |
 | `c2` | 青嵐 (male) | 清爽的少年聲 | 1 | 74 MB + vocoder `c2` (54 MB) |
 | `d6` | 沉川 (male) | 低沉有磁性的男聲 | 1 | 74 MB + vocoder `d6` (54 MB) |
 | `b9` | 眠月 (female) | 輕柔慢語的女聲，適合睡前聽 | 1 | 128 MB (acoustic model, its own vocoder and tokens) |
+| `b8` | 星鈴 (female) | 清亮靈動的少女聲 | 1 | 128 MB (acoustic model, its own vocoder and tokens) |
 
 `voices.json` lists every file with its download URL, size and SHA-256. Each voice is a
 [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) acoustic model plus a
