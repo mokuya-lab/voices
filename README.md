@@ -9,10 +9,11 @@ Every voice is synthetic: it was designed with a text prompt and does not imitat
 
 | ID | Name | Description | Version | Files |
 |---|---|---|---|---|
-| `ruoxi` | 若汐 | 溫柔的年輕女聲 | 1 | 74 MB + shared vocoder `v1` (54 MB) |
+| `ruoxi` | 若汐 (female) | 溫柔的年輕女聲 | 1 | 74 MB + vocoder `v1` (54 MB) |
+| `b9` | 眠月 (female) | 輕柔慢語的女聲，適合睡前聽 | 1 | 74 MB + vocoder `b9` (54 MB) |
 
 `voices.json` lists every file with its download URL, size and SHA-256. Each voice is a
-[Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) acoustic model plus a shared
+[Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) acoustic model plus a
 [Vocos](https://github.com/gemelo-ai/vocos) vocoder, both exported to ONNX for
 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (`OfflineTtsMatchaModelConfig`), 24 kHz mono.
 The models take the token sequence listed in `tokens.txt` (Zhuyin-based phonemes with tones);
