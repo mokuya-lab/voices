@@ -6,6 +6,12 @@
       "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-v1/vocos.onnx",
       "size": 54156044,
       "sha256": "33290ab23cde8143894e14269d987e33a3bd971bc0bd6c6ba3246306a4f27b7b"
+    },
+    "b9": {
+      "name": "vocos.onnx",
+      "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-b9/vocos.onnx",
+      "size": 54156091,
+      "sha256": "f3be69b7680effa3ae1df2d2f8de77ddbe4be177e5e5e14af24bfb0bfb5eb986"
     }
   },
   "voices": [
@@ -28,7 +34,30 @@
           "size": 487,
           "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
         }
-      ]
+      ],
+      "gender": "female"
+    },
+    {
+      "id": "b9",
+      "name": "眠月",
+      "description": "輕柔慢語的女聲，適合睡前聽",
+      "version": 1,
+      "vocoder": "b9",
+      "files": [
+        {
+          "name": "matcha.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v1/matcha.onnx",
+          "size": 74313178,
+          "sha256": "36cbdbc27b63a7ce637497ebd6016e54b1b94cc7fd4bd52042b45c914054f5bb"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v1/tokens.txt",
+          "size": 487,
+          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
+        }
+      ],
+      "gender": "female"
     }
   ],
   "license": "CC-BY-NC-ND-4.0"
