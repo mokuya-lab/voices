@@ -7,12 +7,6 @@
       "size": 54156044,
       "sha256": "33290ab23cde8143894e14269d987e33a3bd971bc0bd6c6ba3246306a4f27b7b"
     },
-    "b8": {
-      "name": "vocos.onnx",
-      "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-b8/vocos.onnx",
-      "size": 54156091,
-      "sha256": "874d7690f52e871c623096ab4d431d82c2b711a246ad18e9fb639b6444003d17"
-    },
     "c2": {
       "name": "vocos.onnx",
       "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-c2/vocos.onnx",
@@ -43,28 +37,6 @@
         {
           "name": "tokens.txt",
           "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v1/tokens.txt",
-          "size": 487,
-          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
-        }
-      ],
-      "gender": "female"
-    },
-    {
-      "id": "b8",
-      "name": "星鈴",
-      "description": "清亮靈動的少女聲",
-      "version": 1,
-      "vocoder": "b8",
-      "files": [
-        {
-          "name": "matcha.onnx",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/b8-v1/matcha.onnx",
-          "size": 74313178,
-          "sha256": "cc3a899a1ee8bc7d9bb872214bd92e8dfb700c5421e395bdd7aebf60f712f9f8"
-        },
-        {
-          "name": "tokens.txt",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/b8-v1/tokens.txt",
           "size": 487,
           "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
         }
@@ -139,6 +111,34 @@
           "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v1/vocos.onnx",
           "size": 54156091,
           "sha256": "f3be69b7680effa3ae1df2d2f8de77ddbe4be177e5e5e14af24bfb0bfb5eb986"
+        }
+      ],
+      "gender": "female"
+    },
+    {
+      "id": "b8",
+      "name": "星鈴",
+      "description": "清亮靈動的少女聲",
+      "version": 1,
+      "vocoder": "own",
+      "files": [
+        {
+          "name": "matcha.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/b8-v1/matcha.onnx",
+          "size": 74313178,
+          "sha256": "cc3a899a1ee8bc7d9bb872214bd92e8dfb700c5421e395bdd7aebf60f712f9f8"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/b8-v1/tokens.txt",
+          "size": 487,
+          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
+        },
+        {
+          "name": "vocos.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/b8-v1/vocos.onnx",
+          "size": 54156091,
+          "sha256": "874d7690f52e871c623096ab4d431d82c2b711a246ad18e9fb639b6444003d17"
         }
       ],
       "gender": "female"
