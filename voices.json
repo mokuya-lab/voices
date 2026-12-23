@@ -85,7 +85,13 @@
           "sha256": "874d7690f52e871c623096ab4d431d82c2b711a246ad18e9fb639b6444003d17"
         }
       ],
-      "gender": "female"
+      "gender": "female",
+      "sample": {
+        "name": "sample.m4a",
+        "url": "https://github.com/mokuya-lab/voices/releases/download/b8-v1/sample.m4a",
+        "size": 65445,
+        "sha256": "844c9bbec720c6136266e0ee7372b99217bd603d388bc953cf618a089dc17236"
+      }
     },
     {
       "id": "c2",
