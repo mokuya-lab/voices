@@ -24,6 +24,12 @@
       "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-c2/vocos.onnx",
       "size": 54156091,
       "sha256": "41dbe7483f303b3a3911390d585ab5caccc66e8e4169a49a1f6abeafd69e672c"
+    },
+    "d6": {
+      "name": "vocos.onnx",
+      "url": "https://github.com/mokuya-lab/voices/releases/download/vocoder-d6/vocos.onnx",
+      "size": 54156091,
+      "sha256": "ffcb2cfda7eb89fc209d73107a5dd7100f86549bba840d19fcf1e43df9318fe9"
     }
   },
   "voices": [
@@ -109,6 +115,28 @@
         {
           "name": "tokens.txt",
           "url": "https://github.com/mokuya-lab/voices/releases/download/c2-v1/tokens.txt",
+          "size": 487,
+          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
+        }
+      ],
+      "gender": "male"
+    },
+    {
+      "id": "d6",
+      "name": "沉川",
+      "description": "低沉有磁性的男聲",
+      "version": 1,
+      "vocoder": "d6",
+      "files": [
+        {
+          "name": "matcha.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/d6-v1/matcha.onnx",
+          "size": 74313178,
+          "sha256": "9b7d636415eb5711665a9ac1c16fb26f7f0bcbbb90b2654bbc813d53cdb78f07"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/d6-v1/tokens.txt",
           "size": 487,
           "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
         }
