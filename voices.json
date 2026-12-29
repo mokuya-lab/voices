@@ -10,34 +10,6 @@
   },
   "voices": [
     {
-      "id": "ruoxi",
-      "name": "若汐",
-      "description": "溫柔的年輕女聲",
-      "version": 1,
-      "vocoder": "v1",
-      "files": [
-        {
-          "name": "matcha.onnx",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v1/matcha.onnx",
-          "size": 74313178,
-          "sha256": "db0a4a99511ae32e9f5cbf5bf35d88b61d7dec06a948281ba0227037e5d11b38"
-        },
-        {
-          "name": "tokens.txt",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v1/tokens.txt",
-          "size": 487,
-          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
-        }
-      ],
-      "gender": "female",
-      "sample": {
-        "name": "sample.m4a",
-        "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v1/sample.m4a",
-        "size": 68119,
-        "sha256": "5cdfd37ebde31aae03d56913618de50ea9f526e870c3c972d8296f1a31a3276e"
-      }
-    },
-    {
       "id": "b9",
       "name": "眠月",
       "description": "輕柔慢語的女聲，適合睡前聽",
@@ -172,6 +144,34 @@
         "size": 73448,
         "sha256": "874fac7bb1e1e7dce085499ed45e6b39cbf35253b54e6bd2acd868b9dcd5de26"
       }
+    },
+    {
+      "id": "ruoxi",
+      "name": "若汐",
+      "description": "溫柔的年輕女聲",
+      "version": 2,
+      "vocoder": "own",
+      "files": [
+        {
+          "name": "matcha.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v2/matcha.onnx",
+          "size": 74354672,
+          "sha256": "bcde3521738ff9a7cc39c48e6e7b2047355b9a9407648e41cb6cadbce52d72df"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v2/tokens.txt",
+          "size": 852,
+          "sha256": "620741ad6406a981a479ff87029858c27bf2ff4ebe6f97e9b7bee35043360380"
+        },
+        {
+          "name": "vocos.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/ruoxi-v2/vocos.onnx",
+          "size": 54156044,
+          "sha256": "0cd3f18f31bc48b97b37bbc08ecbbcfc52378cb413187da302453ad07d4ab63a"
+        }
+      ],
+      "gender": "female"
     }
   ],
   "license": "CC-BY-NC-ND-4.0"
