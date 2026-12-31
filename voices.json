@@ -16,40 +16,6 @@
   },
   "voices": [
     {
-      "id": "d6",
-      "name": "沉川",
-      "description": "低沉有磁性的男聲",
-      "version": 1,
-      "vocoder": "own",
-      "files": [
-        {
-          "name": "matcha.onnx",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/d6-v1/matcha.onnx",
-          "size": 74313178,
-          "sha256": "9b7d636415eb5711665a9ac1c16fb26f7f0bcbbb90b2654bbc813d53cdb78f07"
-        },
-        {
-          "name": "tokens.txt",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/d6-v1/tokens.txt",
-          "size": 487,
-          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
-        },
-        {
-          "name": "vocos.onnx",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/d6-v1/vocos.onnx",
-          "size": 54156091,
-          "sha256": "ffcb2cfda7eb89fc209d73107a5dd7100f86549bba840d19fcf1e43df9318fe9"
-        }
-      ],
-      "gender": "male",
-      "sample": {
-        "name": "sample.m4a",
-        "url": "https://github.com/mokuya-lab/voices/releases/download/d6-v1/sample.m4a",
-        "size": 73448,
-        "sha256": "874fac7bb1e1e7dce085499ed45e6b39cbf35253b54e6bd2acd868b9dcd5de26"
-      }
-    },
-    {
       "id": "ruoxi",
       "name": "若汐",
       "description": "溫柔的年輕女聲",
@@ -137,6 +103,28 @@
         {
           "name": "tokens.txt",
           "url": "https://github.com/mokuya-lab/voices/releases/download/c2-v2/tokens.txt",
+          "size": 852,
+          "sha256": "620741ad6406a981a479ff87029858c27bf2ff4ebe6f97e9b7bee35043360380"
+        }
+      ],
+      "gender": "male"
+    },
+    {
+      "id": "d6",
+      "name": "沉川",
+      "description": "低沉有磁性的男聲",
+      "version": 2,
+      "vocoder": "shared2",
+      "files": [
+        {
+          "name": "matcha.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/d6-v2/matcha.onnx",
+          "size": 74354672,
+          "sha256": "57c6181b2f8e8b767c06d391ffa98f7f3253b8a6e7b1872e08c71000d5be3829"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/d6-v2/tokens.txt",
           "size": 852,
           "sha256": "620741ad6406a981a479ff87029858c27bf2ff4ebe6f97e9b7bee35043360380"
         }
