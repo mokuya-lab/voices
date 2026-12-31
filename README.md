@@ -9,11 +9,11 @@ Every voice is synthetic: it was designed with a text prompt and does not imitat
 
 | ID | Name | Description | Version | Files |
 |---|---|---|---|---|
-| `c2` | 青嵐 (male) | 清爽的少年聲 | 1 | 128 MB (acoustic model, its own vocoder and tokens) |
 | `d6` | 沉川 (male) | 低沉有磁性的男聲 | 1 | 128 MB (acoustic model, its own vocoder and tokens) |
 | `ruoxi` | 若汐 (female) | 溫柔的年輕女聲 | 2 | 129 MB (acoustic model, its own vocoder and tokens) |
 | `b8` | 星鈴 (female) | 清亮靈動的少女聲 | 2 | 74 MB + shared vocoder `shared2` (54 MB) |
 | `b9` | 眠月 (female) | 輕柔慢語的女聲，適合睡前聽 | 2 | 74 MB + shared vocoder `shared2` (54 MB) |
+| `c2` | 青嵐 (male) | 清爽的少年聲 | 2 | 74 MB + shared vocoder `shared2` (54 MB) |
 
 `voices.json` lists every file with its download URL, size and SHA-256. Each voice is a
 [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS) acoustic model plus a
@@ -48,7 +48,7 @@ the legal text applies.
 
 **Attribution.** When you share the models, credit them like this:
 
-> 青嵐 voice model by Mokuya Lab, licensed under CC BY-NC-ND 4.0 —
+> 沉川 voice model by Mokuya Lab, licensed under CC BY-NC-ND 4.0 —
 > https://github.com/mokuya-lab/voices
 
 **Commercial use.** For a commercial license or any use the license above does not allow,
@@ -66,7 +66,7 @@ for everyone else and does not limit the copyright holder.
 - **可以**：個人、非商業用途的下載、使用和朗讀；在非商業用途下原封不動地轉發，並標示出處。
 - **不可以商用**：包括販售或授權模型、用在付費或有廣告的產品或服務、拿產生的音檔去賺錢。
 - **不可以發佈改作**：微調、重新訓練、蒸餾、合併、剪枝、量化或轉檔後的模型，以及用這些模型或它們產生的聲音練出的新聲音，都不能散布或公開。
-- **標示方式**：「青嵐 聲音模型由 Mokuya Lab 製作，以 CC BY-NC-ND 4.0 授權 — https://github.com/mokuya-lab/voices」
+- **標示方式**：「沉川 聲音模型由 Mokuya Lab 製作，以 CC BY-NC-ND 4.0 授權 — https://github.com/mokuya-lab/voices」
 - **商業授權**：請來信 mokuyalab@gmail.com。
 - Mokuya Lab 自己的 App 以著作權人身分使用這些模型，不受上述限制。
 
