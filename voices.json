@@ -119,7 +119,13 @@
           "sha256": "620741ad6406a981a479ff87029858c27bf2ff4ebe6f97e9b7bee35043360380"
         }
       ],
-      "gender": "male"
+      "gender": "male",
+      "sample": {
+        "name": "sample.m4a",
+        "url": "https://github.com/mokuya-lab/voices/releases/download/c2-v2/sample.m4a",
+        "size": 64738,
+        "sha256": "eff00d0a04044c92a61d607bd82b1173fb1662b72b365f5102ae11eaa9d0a892"
+      }
     },
     {
       "id": "d6",
