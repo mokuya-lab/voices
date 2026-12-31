@@ -16,40 +16,6 @@
   },
   "voices": [
     {
-      "id": "b9",
-      "name": "眠月",
-      "description": "輕柔慢語的女聲，適合睡前聽",
-      "version": 1,
-      "vocoder": "own",
-      "files": [
-        {
-          "name": "matcha.onnx",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v1/matcha.onnx",
-          "size": 74313178,
-          "sha256": "36cbdbc27b63a7ce637497ebd6016e54b1b94cc7fd4bd52042b45c914054f5bb"
-        },
-        {
-          "name": "tokens.txt",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v1/tokens.txt",
-          "size": 487,
-          "sha256": "56f9cbe0b192221cb7dc1c31c1dd66e74238efb2cff605bb013ddf66bbdba308"
-        },
-        {
-          "name": "vocos.onnx",
-          "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v1/vocos.onnx",
-          "size": 54156091,
-          "sha256": "f3be69b7680effa3ae1df2d2f8de77ddbe4be177e5e5e14af24bfb0bfb5eb986"
-        }
-      ],
-      "gender": "female",
-      "sample": {
-        "name": "sample.m4a",
-        "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v1/sample.m4a",
-        "size": 73240,
-        "sha256": "36f09e9e5f95235ae150e0e2e3bc5c413b813ac6d8f1897c2bd7f1c5680b4c7d"
-      }
-    },
-    {
       "id": "c2",
       "name": "青嵐",
       "description": "清爽的少年聲",
@@ -161,6 +127,28 @@
         {
           "name": "tokens.txt",
           "url": "https://github.com/mokuya-lab/voices/releases/download/b8-v2/tokens.txt",
+          "size": 852,
+          "sha256": "620741ad6406a981a479ff87029858c27bf2ff4ebe6f97e9b7bee35043360380"
+        }
+      ],
+      "gender": "female"
+    },
+    {
+      "id": "b9",
+      "name": "眠月",
+      "description": "輕柔慢語的女聲，適合睡前聽",
+      "version": 2,
+      "vocoder": "shared2",
+      "files": [
+        {
+          "name": "matcha.onnx",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v2/matcha.onnx",
+          "size": 74354672,
+          "sha256": "97ea842fdab16a788816af47771a620464c8bf3cdf78b521bcf518af91d04965"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://github.com/mokuya-lab/voices/releases/download/b9-v2/tokens.txt",
           "size": 852,
           "sha256": "620741ad6406a981a479ff87029858c27bf2ff4ebe6f97e9b7bee35043360380"
         }
